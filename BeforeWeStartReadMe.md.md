@@ -22,7 +22,7 @@ When document there is, RTFM you should at least try to start.
 - Did you have a look to the text documentation:
   - https://github.com/EloiStree/OpenMacroInputDocumentation
 
-All my code and the application is under "Monthy Beerware license":
+*All my code and the application is under "Monthy Beerware license":*
 > If you enjoy or use my tool, please send a donation equivalent of a beer or a coffee every months to allows me to live and stay focus on re-factoring and upgrade the tool. If you don't, please at least help the community or me at least 1-2 hours every month in return.  
 
 > The current cost of the tool is at 2 year of development spread on 3 years. Every day spend on the tool is 200€ not won and  <10-20€ of food and bill.   
