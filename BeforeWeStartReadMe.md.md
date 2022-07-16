@@ -28,7 +28,8 @@ All my code and the application is under "Monthy Beerware license":
 > The current cost of the tool is at 2 year of development spread on 3 years. Every day spend on the tool is 200€ not won and  <10-20€ of food and bill.
 > The application cost me for the moment: 7,300-14.000€ of time investment and 50.000€ if I would have work for a company instead.
 > Take that in consideration when you use the application. 😉
-
+Send a coffee to me, Éloi: https://ko-fi.com/eloistree  
+Send a donation to reinvest on the project: https://utip.io/openmacroinput  
 
 If ask me some question I will ask the password to know if you read this page.
 Here is the password: ["RTFM"](https://www.youtube.com/results?search_query=read+the+fucking+manual)    
