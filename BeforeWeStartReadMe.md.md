@@ -32,6 +32,6 @@ Send a coffee to me, Éloi: https://ko-fi.com/eloistree
 Send a donation to reinvest on the project: https://utip.io/openmacroinput     
 
 
-If you ask me some question or some support, I will ask the **password** to know if you read this page.
-Here is the password: ["RTFM"](https://www.youtube.com/results?search_query=read+the+fucking+manual) or "May the code be with you"  
+If you ask me some question or some support, I will ask the **password** to know if you read this page.  
+Here is the password: ["RTFM"](https://www.youtube.com/results?search_query=read+the+fucking+manual)  or  "May the code be with you"    
 [![image](https://user-images.githubusercontent.com/20149493/179347998-4674e622-13e7-41ff-90ea-fbec62856637.png)](https://www.youtube.com/results?search_query=read+the+fucking+manual)  
