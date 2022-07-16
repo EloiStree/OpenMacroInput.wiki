@@ -22,9 +22,14 @@ When document there is, RTFM you should at least try to start.
 - Did you have a look to the text documentation:
   - https://github.com/EloiStree/OpenMacroInputDocumentation
 
-If ask me some question I will ask the password to know if you read this page.
-Here is the password.
+All my code and the application is under "Monthy Beerware license":
+> If you enjoy or use my tool, please send a donation equivalent of a beer or a coffee every months to allows me to live and stay focus on re-factoring and upgrade the tool. If you don't, please at least help the community or me at least 1-2 hours every month in return.
 
-The password is : 
-[![image](https://user-images.githubusercontent.com/20149493/179347998-4674e622-13e7-41ff-90ea-fbec62856637.png)](https://www.youtube.com/results?search_query=read+the+fucking+manual)
-["RTFM"](https://www.youtube.com/results?search_query=read+the+fucking+manual)
+> The current cost of the tool is at 2 year of development spread on 3 years. Every day spend on the tool is 200€ not won and  <10-20€ of food and bill.
+> The application cost me for the moment: 7,300-14.000€ of time investment and 50.000€ if I would have work for a company instead.
+> Take that in consideration when you use the application. 😉
+
+
+If ask me some question I will ask the password to know if you read this page.
+Here is the password: ["RTFM"](https://www.youtube.com/results?search_query=read+the+fucking+manual)    
+[![image](https://user-images.githubusercontent.com/20149493/179347998-4674e622-13e7-41ff-90ea-fbec62856637.png)](https://www.youtube.com/results?search_query=read+the+fucking+manual)  
