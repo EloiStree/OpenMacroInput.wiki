@@ -34,4 +34,9 @@ Send a donation to reinvest on the project: https://utip.io/openmacroinput
 
 If you ask me some question or some support, I will ask the **password** to know if you read this page.  
 Here is the password: ["RTFM"](https://www.youtube.com/results?search_query=read+the+fucking+manual)  or  "May the code be with you"    
-[![image](https://user-images.githubusercontent.com/20149493/179347998-4674e622-13e7-41ff-90ea-fbec62856637.png)](https://www.youtube.com/results?search_query=read+the+fucking+manual)  
+[![image](https://user-images.githubusercontent.com/20149493/179347998-4674e622-13e7-41ff-90ea-fbec62856637.png)](https://www.youtube.com/results?search_query=read+the+fucking+manual)
+
+----------------------------
+
+["I read the book and follow the instruction"](https://youtu.be/-XqpAvOaYgY?t=5)
+[![image](https://user-images.githubusercontent.com/20149493/179351669-c336f6bd-e7b7-4831-b154-6c360fa26d10.png)](https://youtu.be/-XqpAvOaYgY?t=5)
