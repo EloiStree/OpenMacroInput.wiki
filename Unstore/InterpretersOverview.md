@@ -25,6 +25,16 @@ See: [.stringtocommands](.stringtocommands) - [.regextocommands](.regextocommand
 - `iidb:0:1037:100:0:2037:2000 request to press left in 100ms and release left at 2000 relative time to when the command is received on the device.
   - See Integer Builder for more information.
 
+You can put in front:
+- `int_udp:i:45` Send the integer to the UDP target you gave
+- `int_ws:i:45` Send the integer on the WebSocket you connected to
+- `int_mqtt:topic:i:45` Send the integer on the MQTT server you connected to with topic.
+- `int_net_all:i:45` Send the integer to all the above when setup and connected.
+
+You can write 
+- `ni:` , `nii:` , `niid:` Equivalent of on all networks
+
+
 ### I: JomiMacro
 
 - jomimacro:nameofthefile
