@@ -1,4 +1,12 @@
 
+Following command are the equivalent of a big emergy red button for the app🚨:
+RED_BUTTON_EXIT : Leave the application
+RED_BUTTON_STOP : Load an emergency empty scene
+RED_BUTTON_PAUSE : Ask developer to pasue everything he can.
+RED_BUTTON_UNPAUSE: Ask developer Relanch what was paused.
+
+
+
 ### I: Macro
 
 - macro:nameofthemacro
