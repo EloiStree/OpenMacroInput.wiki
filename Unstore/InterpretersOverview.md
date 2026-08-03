@@ -36,13 +36,18 @@ You can write
 
 ### I: TBIO Text Byte IO
 
-If you setup a Text Byte Client in your application.
+If you set up a Text Byte Client in your application,
+it can use Mirror in Unity, Godot networking, Steam Networking,
+or an MQTT, UDP, or WebSocket server.
 
-`tbio:text: the text` Send the text on the text channel.
-`tbio:b58: the byte as Base 58` Send given base 58 text in 58 byte base format on the byte channel.
-`tbio:b68: the byte as Base 64` Send given base 64 text in 58 byte base format on the byte channel.
-`tbio:b01: 101010` Convert 1 0 to binary the send the pack of bytes.
-`tbio:iid: index value date` Convert the give IID format to byte array and send it to the byte channel.
+The idea is to have a single connection to the server and send both text and bytes.
+
+Be careful not to spam or DDoS the server, as this may result in being kicked or banned if such protection is implemented.
+* `tbio:text: the text` — Sends the text on the text channel.
+* `tbio:b58: the bytes as Base58` — Decodes the given Base58 text into bytes and sends them on the byte channel.
+* `tbio:b64: the bytes as Base64` — Decodes the given Base64 text into bytes and sends them on the byte channel.
+* `tbio:b01: 101010` — Converts the binary string (`1` and `0`) into a packed byte array and sends it on the byte channel.
+* `tbio:iid: index value date` — Converts the given IID format into a byte array and sends it on the byte channel.
 
 
 ### I: JomiMacro
