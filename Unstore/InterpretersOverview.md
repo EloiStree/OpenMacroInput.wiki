@@ -15,6 +15,16 @@ Following command are the equivalent of a big emergy red button for the app🚨:
 
 See: [.stringtocommands](.stringtocommands) - [.regextocommands](.regextocommands)
 
+### I: iid
+
+- `i:42` Request an integer command.
+- `ii:5:42` Request an index integer command.
+- `iid:5:42:500` request and index integer command in 500 milliseconds.
+- `iid:5:42:1785747112` request and index integer command at a unix seconds.
+  - See [IID](https://github.com/EloiStree/IID) for the date format 
+- `iidb:0:1037:100:0:2037:2000 request to press left in 100ms and release left at 2000 relative time to when the command is received on the device.
+  - See Integer Builder for more information.
+
 ### I: JomiMacro
 
 - jomimacro:nameofthefile
