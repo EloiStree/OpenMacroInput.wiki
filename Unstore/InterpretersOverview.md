@@ -22,7 +22,7 @@ See: [.stringtocommands](.stringtocommands) - [.regextocommands](.regextocommand
 - `iid:5:42:500` request and index integer command in 500 milliseconds.
 - `iid:5:42:1785747112` request and index integer command at a unix seconds.
   - See [IID](https://github.com/EloiStree/IID) for the date format 
-- `iidb:0:1037:100:0:2037:2000 request to press left in 100ms and release left at 2000 relative time to when the command is received on the device.
+- `iidb:0:1037:100:0:2037:2000` request to press left in 100ms and release left at 2000 relative time to when the command is received on the device.
   - See Integer Builder for more information.
 
 You can put in front:
@@ -33,6 +33,16 @@ You can put in front:
 
 You can write 
 - `ni:` , `nii:` , `niid:` Equivalent of on all networks
+
+### I: TBIO Text Byte IO
+
+If you setup a Text Byte Client in your application.
+
+`tbio:text: the text` Send the text on the text channel.
+`tbio:b58: the byte as Base 58` Send given base 58 text in 58 byte base format on the byte channel.
+`tbio:b68: the byte as Base 64` Send given base 64 text in 58 byte base format on the byte channel.
+`tbio:b01: 101010` Convert 1 0 to binary the send the pack of bytes.
+`tbio:iid: index value date` Convert the give IID format to byte array and send it to the byte channel.
 
 
 ### I: JomiMacro
